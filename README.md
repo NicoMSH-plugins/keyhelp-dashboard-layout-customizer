@@ -47,11 +47,6 @@ cd /home/keyhelp/www/keyhelp/dashboard-layout
 
 wget -O dashboard_layout.php https://github.com/NicoMSH-plugins/keyhelp-dashboard-layout-customizer/releases/download/1.0.4/dashboard_layout.php
 wget -O dashboard_layout.js https://github.com/NicoMSH-plugins/keyhelp-dashboard-layout-customizer/releases/download/1.0.4/dashboard_layout.js
-
-if [ -d "/home/keyhelp/www/keyhelp/public" ]; then
-    ln -sfn /home/keyhelp/www/keyhelp/dashboard-layout /home/keyhelp/www/keyhelp/public/dashboard-layout
-    chown -h keyhelp:keyhelp /home/keyhelp/www/keyhelp/public/dashboard-layout
-fi
 ```
 
 ### Step 2: Set Ownership and Permissions
